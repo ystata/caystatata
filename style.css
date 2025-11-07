@@ -1,0 +1,127 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+nav {
+    display: flex;
+    background-color:  #898AC4;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+a {
+    text-decoration: none;
+    color: #FFF2E0;
+}
+
+header {
+    display: flex;
+    background-color: #C0C9EE;
+}
+
+header .profile {
+    width: 450px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #A2AADB;
+}
+
+header .profile img {
+    width: 90%;
+    height: 80%;
+    margin: 20px;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: 10% 20%;
+}
+
+header .title {
+    width: 100%;
+    background-color: #C0C9EE;
+    display: flex;
+    flex-direction: column;
+}
+
+header .title .main p {
+    font-size: 39px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+
+header .title .main span {
+    color: #FFF2E0;
+}
+
+.main, .sub {
+    display: flex;
+}
+
+header .title .sub p {
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: -20px;
+    margin-left: 15px;
+}
+
+section.main {
+    display: flex;
+    flex-direction: column;
+    background-color: paleturquoise;
+    color: #4d91ff;
+}
+
+section.main .post1{
+    display: flex;
+}
+
+section.main .post1 img{
+    width:  40%;
+    display: flex;
+    flex-direction: column;
+}
+
+section.main .post1 .exp {
+    display: flex;
+    flex-direction: column;
+}
+
+.post1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    object-position: 10% 50%;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+section.main h1 {
+    margin-left: 20px;
+}
+
+footer {
+    width: 100%;
+    height: fit-content;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    position: sticky;
+    bottom: 0;
+    background-color: rgb(83, 140, 246);
+    color: paleturquoise;
+    display: flex;
+    justify-content: center;
+}
